@@ -51,7 +51,7 @@ public class Main {
         // Déclarations
         Scanner scanner = new Scanner(System.in);
 
-        String choixOperation = "" ;
+        String choixOperation ;
 
         boolean sortieVolontaire = false; // c'est la variable qui nous permet de mettre fin au programme en sortant de la boucle principale,
 
@@ -85,7 +85,7 @@ public class Main {
                    double number2 = lireDouble(scanner, "Entrez le deuxième nombre : ");
 
                    // ici on sait que les deux nombres sont valides, on peut faire le calcul
-                   double resultat = 0;
+                   double resultat ;
 
                    try {
                        // J'ai changé la méthode calculer, on transmet l'ENUM operation, et c'est la méthode "calculer" qui gère le switch pour faire le bon calcul
